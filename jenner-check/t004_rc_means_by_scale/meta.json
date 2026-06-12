@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_rc_means_by_scale",
+  "source_file": "RollerCosterAnalysis.sas",
+  "source_blob_sha": "2a0e593c88fbea4a424b66eeeda255ebe67db324",
+  "source_commit": "670128afb534b63ec7253eecd3532b22647c8334",
+  "tier": "real_data",
+  "notes": "RollerCosterAnalysis.sas (PROC MEANS CLASS Scale) \u2014 Group comparison by Scale: N, mean, median of TopSpeed and numlength. Inline sample stands in for the CSV."
+}

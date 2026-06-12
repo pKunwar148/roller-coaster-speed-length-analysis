@@ -1,0 +1,98 @@
+PROC SGPANEL Output
+Data: rcoaster
+
+Variables: Coaster, Scale, Type, Design, length, TopSpeed, MaxHeight, Drop, Duration, numlength
+
+   Coaster       Scale        Type      Design      length    TopSpeed   MaxHeight        Drop    Duration   numlength
+----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------
+Adrenaline Peak     Extreme       Steel    Sit Down        1050          45          72          70          66        1050
+ Afterburn     Extreme       Steel    Inverted        2956          62         113         110         167        2956
+Aftershock     Extreme       Steel    Inverted        1204        65.6       191.6         177          92        1204
+Alpengeist     Extreme       Steel    Inverted        3828          67         195         170         190        3828
+  Anaconda     Extreme       Steel    Sit Down        2700          50         128         144         110        2700
+Apollo's Chariot     Extreme       Steel    Sit Down        4882          73         170         210         135        4882
+   Banshee     Extreme       Steel    Inverted        4124          68         167         150         160        4124
+Batman - The Dark Knight     Extreme       Steel    Sit Down        2600          55       117.8       110.3         140        2600
+Batman The Ride     Extreme       Steel    Inverted        2700          50         105        84.5         120        2700
+Batman The Ride     Extreme       Steel        Wing        1019          38         120          55         144        1019
+Batman The Ride     Extreme       Steel    Inverted        2700          50         105        84.5         120        2700
+Batman The Ride     Extreme       Steel    Inverted        2700          50         100        84.5         120        2700
+American Eagle     Extreme        Wood    Sit Down        4650          66         127         147         143        4650
+Apocalypse the Ride     Extreme        Wood    Sit Down        2877        50.1          95        87.3         180        2877
+Arkansas Twister     Extreme        Wood    Sit Down        3340          50          95          92         123        3340
+     Beast     Extreme        Wood    Sit Down        7359        64.8         110         141         250        7359
+Boardwalk Bullet     Extreme        Wood    Sit Down        3236          51          96          92         120        3236
+      Boss     Extreme        Wood    Sit Down        4631        66.3         122         150         186        4631
+Boulder Dash     Extreme        Wood    Sit Down        4725          60         110         115         150        4725
+   Cheetah     Extreme        Wood    Sit Down        2680          52          92          90         126        2680
+     Comet     Extreme        Wood    Sit Down        4197          55          95          87         120        4197
+     Comet     Extreme        Wood    Sit Down        3360          50          84          78         105        3360
+   Cyclops     Extreme        Wood    Sit Down        1900          58          70          75          60        1900
+   El Toro     Extreme        Wood    Sit Down        4400          70         181         176         102        4400
+Air Grover      Family       Steel    Sit Down         628          22          25        22.5          47         628
+Barnstormer      Family       Steel    Sit Down           .          25          30          20          60           .
+Barnyard Dance      Family       Steel    Sit Down         190           .          14           .           .         190
+       Bat      Family       Steel    Inverted      1122.1          26        48.6           .          90      1122.1
+ Bear Trax      Family       Steel    Sit Down         380          15          15          12          52         380
+Black Diamond      Family       Steel    Sit Down           .          12          35           .         230           .
+Blazin' Buckaroo      Family       Steel    Sit Down         337          15          16          13           .         337
+Blazing Fury      Family       Steel    Sit Down        1520          22          22           .         189        1520
+  Bobsleds      Family       Steel    Sit Down        1240          23          31          16          89        1240
+   Bombora      Family       Steel    Sit Down        1040          31          45           .          71        1040
+Bubbles The Coaster      Family       Steel    Sit Down           .           .          16           .          84           .
+Canyon Blaster      Family       Steel    Sit Down         416          10           8           6          52         416
+Blue Streak      Family        Wood    Sit Down        2900          50          87          79         140        2900
+Coastersaurus      Family        Wood    Sit Down        1365          32          40           .          50        1365
+     Comet      Family        Wood    Sit Down        1300          25          37          25          84        1300
+Dragon Coaster      Family        Wood    Sit Down        3400          45          80          60         120        3400
+Kentucky Flyer      Family        Wood    Sit Down        1288          35          47          44           .        1288
+Kiddy Coaster      Family        Wood    Sit Down         300           .          18          10          73         300
+Lil' Dipper      Family        Wood    Sit Down         450           .          17           8          65         450
+Little Dipper      Family        Wood    Sit Down         700          25          28          20          50         700
+    Meteor      Family        Wood    Sit Down         900          20          28          20          50         900
+Oscar's Wacky Taxi      Family        Wood    Sit Down        1205          34          43          39         117        1205
+   Pegasus      Family        Wood    Sit Down        1600          30          60          45          73        1600
+Rollo Coaster      Family        Wood    Sit Down         900          25          27          25          75         900
+Dinosaur Canyon      Kiddie       Steel    Sit Down           .           .           8           .         154           .
+Dragon Coaster      Kiddie       Steel    Sit Down           .           8           9           .          45           .
+Flying Dragon      Kiddie       Steel    Sit Down         280           8          11           8          90         280
+Freeway Coaster      Kiddie       Steel    Sit Down         280           .          16          13          57         280
+Kiddie Coaster      Kiddie       Steel    Sit Down         300           .          18          10          73         300
+Kiddie Coaster      Kiddie       Steel    Sit Down         300           .          18          10          73         300
+Lil Dipper Roller Coaster      Kiddie       Steel    Sit Down         280           7          12           6          50         280
+Lil' Phantom      Kiddie       Steel    Sit Down         154          15           7           6          30         154
+Little Coaster      Kiddie       Steel    Sit Down         280           7          12           6          50         280
+Little Dipper      Kiddie       Steel    Sit Down         280           7          12           6          50         280
+Little Dipper      Kiddie       Steel    Sit Down         280           7          12           6          50         280
+Little Dipper      Kiddie       Steel    Sit Down         280           7          12           6          50         280
+Jack Rabbit      Kiddie        Wood    Sit Down        2130          50          60          75         115        2130
+Adventure Express      Thrill       Steel    Sit Down        2963          35          63          47         140        2963
+Alpine Bobsled      Thrill       Steel     Bobsled        1490          35          64          20         100        1490
+Apple Zapple      Thrill       Steel    Sit Down      1312.3          35        51.8        49.8          87      1312.3
+ Avalanche      Thrill       Steel     Bobsled        1906          35          69          12          90        1906
+Back Lot Stunt Coaster      Thrill       Steel    Sit Down        1960          40        45.2        31.2          64        1960
+Backlot Stunt Coaster      Thrill       Steel    Sit Down        1960          40        45.2        31.2          64        1960
+ Barracuda      Thrill       Steel    Sit Down        1200           .          25           .          49        1200
+       Bat      Thrill       Steel   Suspended        2352          51          78          70         112        2352
+Big Bad John      Thrill       Steel    Sit Down        2349          37          32          41         180        2349
+Big Thunder Mountain Railroad      Thrill       Steel    Sit Down        2671          28           .           .           .        2671
+Big Thunder Mountain Railroad      Thrill       Steel    Sit Down        2780          36          45          35         210        2780
+Big Timber Log Ride      Thrill       Steel    Sit Down           .          30          50          40         330           .
+American Thunder      Thrill        Wood    Sit Down        2713          48          82          80         110        2713
+Big Dipper      Thrill        Wood    Sit Down           .           .          50          35         100           .
+Blue Streak      Thrill        Wood    Sit Down        2558          40          78          72         105        2558
+Cannon Ball      Thrill        Wood    Sit Down        2272          50          70          70          94        2272
+Classic Coaster      Thrill        Wood    Sit Down        2650          50          55          52         105        2650
+Cornball Express      Thrill        Wood    Sit Down        2100          45          55          78          93        2100
+   Cyclone      Thrill        Wood    Sit Down        2800          55          80          80         120        2800
+   Cyclone      Thrill        Wood    Sit Down      2850.3          60          75        58.6         110      2850.3
+Flying Turns      Thrill        Wood     Bobsled        1300          24          50           .         113        1300
+Giant Dipper      Thrill        Wood    Sit Down        2640          55          70          65         112        2640
+Giant Dipper      Thrill        Wood    Sit Down        2600          55          73          62         113        2600
+Hoosier Hurricane      Thrill        Wood    Sit Down        2891          51          77          98         136        2891
+
+TopSpeed: N=75, Min=7.0000, Max=73.0000, Mean=39.1973, Sum=2939.8000
+MaxHeight: N=84, Min=7.0000, Max=195.0000, Mean=62.7286, Sum=5269.2000
+Drop: N=73, Min=6.0000, Max=210.0000, Mean=61.9781, Sum=4524.4000
+Duration: N=81, Min=30.0000, Max=330.0000, Mean=107.5802, Sum=8714.0000
+numlength: N=78, Min=154.0000, Max=7359.0000, Mean=2027.7013, Sum=158160.7000

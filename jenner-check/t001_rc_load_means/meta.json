@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_rc_load_means",
+  "source_file": "RollerCosterAnalysis.sas",
+  "source_blob_sha": "2a0e593c88fbea4a424b66eeeda255ebe67db324",
+  "source_commit": "670128afb534b63ec7253eecd3532b22647c8334",
+  "tier": "real_data",
+  "notes": "RollerCosterAnalysis.sas (PROC IMPORT load + numlength DATA step) \u2014 Loads an 85-row stratified inline sample of the 635USrollercoasters dataset, derives numlength via input(length,comma9.), and summarizes TopSpeed and numlength with PROC MEANS. External CSV import replaced by inline DATALINES so the bundle is self-contained."
+}

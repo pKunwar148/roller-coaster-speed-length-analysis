@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T18:41:58Z",
+  "_captured_run_id": "r_019ebd23ae197711a83281c9a5a70b2e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: Read 85 rows from DATALINES.",
+    "NOTE: Wrote rcoaster (85 rows, 10 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

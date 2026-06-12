@@ -1,0 +1,24 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA rcoaster_raw
+
+NOTE: Processing inline DATALINES (85 lines)
+
+NOTE: Read 85 rows from DATALINES.
+NOTE: Wrote rcoaster_raw (85 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rcoaster
+
+
+NOTE: Read 85 rows from rcoaster_raw.
+NOTE: Wrote rcoaster (85 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=rcoaster
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

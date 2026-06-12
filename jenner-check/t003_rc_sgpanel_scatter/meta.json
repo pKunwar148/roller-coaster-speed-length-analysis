@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_rc_sgpanel_scatter",
+  "source_file": "RollerCosterAnalysis.sas",
+  "source_blob_sha": "2a0e593c88fbea4a424b66eeeda255ebe67db324",
+  "source_commit": "670128afb534b63ec7253eecd3532b22647c8334",
+  "tier": "real_data",
+  "notes": "RollerCosterAnalysis.sas (PROC SGPANEL panelby Scale scatter) \u2014 Reproduces the panel scatter of numlength vs TopSpeed, one cell per Scale category. Inline sample stands in for the CSV."
+}

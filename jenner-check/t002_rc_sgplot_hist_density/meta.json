@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_rc_sgplot_hist_density",
+  "source_file": "RollerCosterAnalysis.sas",
+  "source_blob_sha": "2a0e593c88fbea4a424b66eeeda255ebe67db324",
+  "source_commit": "670128afb534b63ec7253eecd3532b22647c8334",
+  "tier": "real_data",
+  "notes": "RollerCosterAnalysis.sas (PROC SGPLOT histogram + kernel density on TopSpeed) \u2014 Reproduces the TopSpeed distribution chart (histogram + kernel-density overlay). Inline sample stands in for the CSV."
+}

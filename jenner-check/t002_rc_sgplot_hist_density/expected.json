@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T18:41:58Z",
+  "_captured_run_id": "r_019ebd23993a78f0a4b6dcbe6b54c8f9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SGPLOT data=rcoaster",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: Read 85 rows from DATALINES.",
+    "NOTE: Wrote rcoaster (85 rows, 10 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
